@@ -704,7 +704,7 @@ Es ampliamente utilizada en:
 ## Diferencia entre Estandarización y Normalización
 
 | Técnica         | Resultado                 | Uso principal                   |
-|------------------------|------------------------|------------------------|
+|-----------------|---------------------------|---------------------------------|
 | Estandarización | Media = 0, desviación = 1 | Modelos estadísticos y ML       |
 | Min-Max         | Valores entre 0 y 1       | Redes neuronales y escalamiento |
 
